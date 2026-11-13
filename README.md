@@ -79,25 +79,30 @@ Probada en varios PCs reales: **más FPS y menos input lag**.
 ## Cómo funciona por dentro
 
 ```mermaid
-flowchart LR
-    UI["Interfaz WPF<br/>11 páginas"] --> Motor
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#0F1318", "primaryTextColor": "#EEF1F5", "primaryBorderColor": "#FF7A1A", "lineColor": "#FF7A1A", "clusterBkg": "#07090C", "clusterBorder": "#354050", "titleColor": "#9AA4B2", "fontSize": "15px"}}}%%
+flowchart TB
+    UI["Interfaz WPF · 11 páginas"]
 
     subgraph Core["TigerOS.Core"]
         Catalogo["Catálogo JSON<br/>171 ajustes con su evidencia"] --> Motor["Motor<br/>aplica · comprueba · revierte"]
-        Motor --> Ejecutores["Ejecutores<br/>registro · servicios · tareas<br/>energía · apps · arranque"]
+        Motor --> Ejecutores["Ejecutores<br/>registro · servicios · tareas · energía · apps"]
         Motor --> Diario["Diario y copias<br/>estado previo de cada cambio"]
         Sensores["Sensores<br/>LibreHardwareMonitor · NVML · PDH"]
         Medicion["Medición<br/>PresentMon + estadística"]
         Conocimiento["Conocimiento versionado<br/>VALORANT · Fortnite · drivers"]
     end
 
+    UI --> Motor
+    UI --> Sensores
+    UI --> Medicion
+    UI --> Conocimiento
     Diario --> Historial["Historial<br/>deshacer por ajuste"]
     Diario --> Restaurar["TigerOS-Restaurar.cmd<br/>plan B en texto plano"]
 ```
 
-**Decisiones de ingeniería**
+### Decisiones de ingeniería
 
-| | |
+| Principio | Cómo se cumple |
 |---|---|
 | **Reversible por diseño** | Antes de escribir nada guarda el valor original; después comprueba que el cambio quedó hecho. Si una pasada falla a medias, vuelve atrás. |
 | **Plan B sin la app** | Un fichero `.cmd` de texto plano restaura el PC aunque el ejecutable no abra. |
@@ -110,7 +115,7 @@ flowchart LR
 
 ## En cifras
 
-| | |
+| Concepto | Valor |
 |---|---|
 | Ajustes en el catálogo | **171**, repartidos en 3 niveles |
 | Páginas | **11** |
