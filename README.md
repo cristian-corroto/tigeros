@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td width="42%" align="center" valign="middle">
-<a href="https://cristian-corroto.netlify.app/proyectos/tigeros"><img src="assets/video.webp" alt="Ver el vídeo de TigerOS" width="300"></a>
+<a href="https://cristian-corroto.pages.dev/proyectos/tigeros"><img src="assets/video.webp" alt="Ver el vídeo de TigerOS" width="300"></a>
 <br><sub>▶ Ver el vídeo (se abre en mi portfolio)</sub>
 </td>
 <td width="58%" valign="middle">
@@ -136,7 +136,7 @@ En pruebas con un grupo reducido de usuarios. **Sin descarga pública por ahora*
 
 Diseñada y desarrollada por **Cristian Corroto**, con apoyo de IA en el código y en la investigación de cada ajuste de Windows. Yo decidí qué tenía que hacer y cómo controlar cada cambio, y la probé nivel a nivel en PCs reales.
 
-[Portfolio](https://cristian-corroto.netlify.app) · [LinkedIn](https://www.linkedin.com/in/cristian-corroto)
+[Portfolio](https://cristian-corroto.pages.dev) · [LinkedIn](https://www.linkedin.com/in/cristian-corroto)
 
 ---
 
