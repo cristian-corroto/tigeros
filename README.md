@@ -8,11 +8,17 @@
 
 <br>
 
-![Windows 10 · 11](https://img.shields.io/badge/Windows-10%20·%2011-0F1318?style=for-the-badge&logo=windows11&logoColor=4CC9F0)
+![Windows 10 · 11](https://img.shields.io/badge/Windows-10%20·%2011-0F1318?style=for-the-badge&labelColor=4CC9F0)
 ![.NET 10](https://img.shields.io/badge/.NET-10-0F1318?style=for-the-badge&logo=dotnet&logoColor=B49BFF)
 ![C# · WPF](https://img.shields.io/badge/C%23-WPF-0F1318?style=for-the-badge&labelColor=FF7A1A)
 ![Pruebas](https://img.shields.io/badge/pruebas-1.300%2B-0F1318?style=for-the-badge&labelColor=4FD18B)
 ![Estado](https://img.shields.io/badge/estado-en%20pruebas-0F1318?style=for-the-badge&labelColor=6B7685)
+
+<br>
+
+### [🌐 tigeros.cristiancorroto.com](https://tigeros.cristiancorroto.com)
+
+<sub>La app · <a href="#la-app">README de la app</a> &nbsp;|&nbsp; La web · <a href="web/README.md">README de la web</a></sub>
 
 </div>
 
@@ -73,6 +79,21 @@ Probada en varios PCs reales: **más FPS y menos input lag**.
 <td><img src="assets/capturas/herramientas.webp" alt="Herramientas"><br><sub><b>Herramientas</b> · pruebas de ratón y red, y un catálogo de utilidades con su fuente.</sub></td>
 </tr>
 </table>
+
+---
+
+## La web
+
+<a href="https://tigeros.cristiancorroto.com"><img src="assets/web/d.webp" alt="Portada de la web de TigerOS" width="100%"></a>
+
+<table>
+<tr>
+<td width="50%"><img src="assets/web/aj.webp" alt="Sección Al jugar de la web"><br><sub><b>Al jugar</b> · las nueve acciones se encienden como en la app.</sub></td>
+<td width="50%"><img src="assets/web/lic.webp" alt="Licencias de la web"><br><sub><b>Licencias</b> · pago único, pase de un día y segundo PC.</sub></td>
+</tr>
+</table>
+
+Web propia, sin frameworks: HTML, CSS y JavaScript. Todos los detalles en el **[README de la web](web/README.md)**.
 
 ---
 
