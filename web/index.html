@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TigerOS · Windows a tu juego</title>
+<meta name="description" content="TigerOS optimiza Windows 10 y 11 para jugar: más FPS, menos input lag y un sistema más fluido. Cada cambio se comprueba y se puede deshacer. Soporte personal de por vida.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TigerOS · Windows a tu juego">
+<meta property="og:description" content="Más FPS, menos input lag y un Windows más fluido. Cada cambio comprobado y reversible. Soporte personal de por vida.">
+<meta property="og:image" content="https://tigeros.cristiancorroto.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="img/tiger.png">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" type="image/png" href="img/tiger.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css?v=19">
+<script>(function(){try{var h=document.documentElement;if(sessionStorage.getItem('tg-loaded'))return;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;h.classList.add('ld-go')}catch(e){}})()</script>
+</head>
+<body>
+
+<!-- precarga -->
+<div class="ld" id="ld" aria-hidden="true">
+  <div class="ld-blocks" id="ldBlocks"></div>
+  <div class="ld-stage"><div class="ld-grid" id="ldGrid"></div><p class="ld-name" id="ldName">TIGEROS</p></div>
+  <div class="ld-log"><span class="ld-pct" id="ldPct">000</span>
+    <ul id="ldLog"><li><i></i>Leyendo el PC</li><li><i></i>Revisando 169 ajustes</li><li><i></i>Copia de seguridad</li><li><i></i>Listo</li></ul></div>
+</div>
+
+<!-- cabecera -->
+<header class="hdr on-dark" id="hdr">
+  <div class="hdr-bar"><div class="hdr-in">
+    <a class="logo" href="#top" aria-label="TigerOS, inicio"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TigerOS</a>
+    <nav class="nav" aria-label="Principal"><ul>
+      <li><a href="#que-hace"><span>01</span>Qué hace</a></li>
+      <li><a href="#pantallas"><span>02</span>Pantallas</a></li>
+      <li><a href="#proceso"><span>03</span>Cómo funciona</a></li>
+      <li><a href="#catalogo"><span>04</span>Catálogo</a></li>
+      <li><a href="#niveles"><span>05</span>Niveles</a></li>
+      <li><a href="#soporte"><span>06</span>Soporte</a></li>
+      <li><a href="#preguntas"><span>07</span>Preguntas</a></li>
+    </ul></nav>
+    <a class="btn quiet hdr-cta" data-mag href="#empezar"><span class="cap"><span class="lbl"><span class="l1">Pide tu clave</span><span class="l2" aria-hidden="true">Pide tu clave</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet">Menú<b aria-hidden="true"><i></i><i></i><i></i><i></i></b></button>
+  </div></div>
+</header>
+
+<div class="sheet dark" id="sheet" role="dialog" aria-modal="true" aria-label="Menú">
+  <div class="sheet-wipe" id="sheetWipe" aria-hidden="true"></div>
+  <div class="sheet-in">
+    <div class="sheet-top"><a class="logo" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TigerOS</a><button class="sheet-x" id="sheetX" type="button">Cerrar ✕</button></div>
+    <ol>
+      <li style="--i:0"><a href="#top"><em>01</em><b>Inicio</b></a></li>
+      <li style="--i:1"><a href="#que-hace"><em>02</em><b>Qué hace</b></a></li>
+      <li style="--i:2"><a href="#pantallas"><em>03</em><b>Pantallas</b></a></li>
+      <li style="--i:3"><a href="#proceso"><em>04</em><b>Cómo funciona</b></a></li>
+      <li style="--i:4"><a href="#catalogo"><em>05</em><b>Catálogo</b></a></li>
+      <li style="--i:5"><a href="#niveles"><em>06</em><b>Niveles</b></a></li>
+      <li style="--i:6"><a href="#soporte"><em>07</em><b>Soporte</b></a></li>
+      <li style="--i:7"><a href="#preguntas"><em>08</em><b>Preguntas</b></a></li>
+    </ol>
+    <div class="sheet-foot"><a class="btn solid" href="#empezar" style="width:100%"><span class="cap"><span class="lbl"><span class="l1">Pide tu clave</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a></div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HÉROE -->
+<section class="sec hero dark" id="hero" aria-label="Inicio">
+  <div class="hero-glow" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+  <div class="hero-wrap">
+    <div class="hero-labels in" style="--d:120ms" aria-hidden="true">
+      <span>[01] Optimizador de Windows para jugar</span>
+      <span><i class="led"></i>Versión privada · acceso por clave</span>
+      <span>Tu PC — <b id="clock" style="font-weight:400">00:00</b></span>
+    </div>
+    <h1 class="h1" aria-label="Windows a tu juego.">
+      <span class="h1-l h1-l1" aria-hidden="true"><span class="in" style="--d:180ms;--y0:90px"><span>Windows</span></span></span>
+      <span class="h1-l h1-l2" aria-hidden="true"><span class="in" style="--d:300ms;--y0:90px"><span>a tu <em>juego.</em></span></span></span>
+    </h1>
+  </div>
+  <div class="obj" id="heroObj" data-cur="Arrastra" role="img" aria-label="Ocho bloques forman un cubo; el bloque naranja entra y encaja en su sitio">
+    <canvas></canvas>
+    <div class="obj-tag" aria-live="off"><i id="tagDot"></i><span class="swap" id="tagTxt">Ajuste 044 · entrando</span></div>
+  </div>
+  <div class="hero-foot">
+    <div class="hero-copy in" style="--d:520ms">
+      <p class="hero-sub">TigerOS quita de Windows lo que sobra para jugar: procesos, servicios y avisos. Cada cambio queda apuntado con su estado anterior, se comprueba al aplicarlo y se puede deshacer.</p>
+      <div class="btns">
+        <a class="btn solid" data-mag href="#empezar"><span class="cap"><span class="lbl"><span class="l1">Pide tu clave</span><span class="l2" aria-hidden="true">Pide tu clave</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+        <a class="btn ghost" data-mag href="#pantallas"><span class="cap"><span class="lbl"><span class="l1">Ver la app</span><span class="l2" aria-hidden="true">Ver la app</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+      </div>
+    </div>
+    <div class="hero-stats in" style="--d:680ms">
+      <div class="stat"><b>169</b><span>Ajustes revisados</span></div>
+      <div class="stat"><b>3</b><span>Niveles</span></div>
+      <div class="stat stat-txt"><b>+FPS</b><span>Menos input lag</span></div>
+    </div>
+  </div>
+  <div class="cur" id="cur" aria-hidden="true" data-m="out"><span class="cur-dot"></span><span class="cur-ring">Arrastra</span></div>
+</section>
+
+<!-- COMPATIBLE -->
+<section class="sec cl light rv" aria-label="Compatible">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eb"><i></i>Compatible</p><h2 class="hd h2" data-hd="Hecho para|*tu* equipo" style="margin-top:22px"></h2></div>
+      <p class="lead fu" style="--d:300ms">Para jugadores de PC en Windows 10 y 11, con gráfica NVIDIA o AMD. Sabe qué juegos tienes y qué anticheat llevan, y nunca lo toca.</p>
+    </div>
+    <div class="cl-grid">
+      <div class="cl-c fu" style="--d:200ms"><span class="cl-n">01</span><div class="cl-f"><span class="wm wm-b">Windows 11</span></div><div class="cl-b"><b>Windows 11</b><span>Probado · compatible</span></div></div>
+      <div class="cl-c fu" style="--d:260ms"><span class="cl-n">02</span><div class="cl-f"><span class="wm wm-e">Windows 10</span></div><div class="cl-b"><b>Windows 10</b><span>Probado · compatible</span></div></div>
+      <div class="cl-c fu" style="--d:320ms"><span class="cl-n">03</span><div class="cl-f"><span class="wm wm-a">NVIDIA</span></div><div class="cl-b"><b>NVIDIA</b><span>14 ajustes propios</span></div></div>
+      <div class="cl-c fu" style="--d:380ms"><span class="cl-n">04</span><div class="cl-f"><span class="wm wm-c">AMD Radeon</span></div><div class="cl-b"><b>AMD</b><span>8 ajustes propios</span></div></div>
+      <div class="cl-c fu" style="--d:440ms"><span class="cl-n">05</span><div class="cl-f"><span class="wm wm-c">Valorant</span></div><div class="cl-b"><b>VALORANT</b><span>Receta propia</span></div></div>
+      <div class="cl-c fu" style="--d:500ms"><span class="cl-n">06</span><div class="cl-f"><span class="wm wm-f">Fortnite</span></div><div class="cl-b"><b>Fortnite</b><span>Receta propia</span></div></div>
+      <div class="cl-c fu" style="--d:560ms"><span class="cl-n">07</span><div class="cl-f"><span class="wm wm-d">PresentMon</span></div><div class="cl-b"><b>PresentMon</b><span>Mide antes y después</span></div></div>
+      <div class="cl-c fu" style="--d:620ms"><span class="cl-n">08</span><div class="cl-f"><span class="wm wm-a">Anticheat</span></div><div class="cl-b"><b>Vanguard · EAC · VAC</b><span>Nunca se toca</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE -->
+<section class="sec st light rv" data-sp aria-label="Cada ajuste queda apuntado, se comprueba al aplicarlo y se deshace cuando quieras">
+  <div class="wrap">
+    <h2 class="st-h" aria-hidden="true">
+      <span class="st-l" style="--a:.1"><span class="st-li">Cada ajuste, <em>apuntado.</em></span></span>
+      <span class="st-l" style="--a:.17"><span class="st-li">Cada cambio, <em>comprobado.</em></span></span>
+      <span class="st-l" style="--a:.24"><span class="st-li">Todo, <em>reversible.</em></span></span>
+    </h2>
+    <div class="st-row">
+      <div class="fu" style="--d:200ms"><p class="eb"><i></i>La app</p>
+        <ul class="st-facts"><li><i>01</i>Un único .exe portable</li><li><i>02</i>Windows 10 y 11 · NVIDIA y AMD</li><li><i>03</i>Sin administrador, solo lectura</li></ul></div>
+      <div class="st-copy fu" style="--d:360ms"><p>TigerOS es una app de escritorio para bajar procesos y carga de CPU en Windows y rendir más en juegos, sabiendo en todo momento qué ha cambiado. Más FPS, menos input lag y un sistema más fluido, con cada cambio medido antes y después con PresentMon.</p>
+        <a class="btn ghost" data-mag href="#proceso"><span class="cap"><span class="lbl"><span class="l1">Cómo funciona</span><span class="l2" aria-hidden="true">Cómo funciona</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="sec vd dark rv" id="video" aria-label="TigerOS en 45 segundos">
+  <div class="wrap vd-grid">
+    <div class="vd-copy">
+      <p class="eb"><i></i>En 45 segundos</p>
+      <h2 class="hd h2" data-hd="Mira lo que|*TigerOS*|hace por ti." style="margin-top:16px"></h2>
+      <p class="lead fu" style="--d:300ms">Cientos de procesos que no usas, servicios que trabajan mientras juegas y apps que nunca abriste. TigerOS lo aparta y te deja el PC para tu juego.</p>
+      <button class="vd-snd fu" style="--d:420ms" type="button" id="vdSnd" aria-pressed="false"><span class="vd-ic" aria-hidden="true"></span><span id="vdSndT">Activar sonido</span></button>
+    </div>
+    <div class="vd-ph fu" style="--d:200ms">
+      <video id="vdV" src="video/tigeros.mp4" poster="video/tigeros-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo de presentación de TigerOS"></video>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ HACE (fijado) -->
+<section class="sec sv dark rv" id="que-hace" data-sp aria-label="Qué hace">
+  <div class="sv-stick">
+    <div class="wrap sv-wrap">
+      <div class="sv-left">
+        <div><p class="eb"><i></i>Qué hace</p><h2 class="hd h2" data-hd="Todo lo que|tu PC *necesita.*" style="margin-top:18px"></h2></div>
+        <div class="sv-panel" id="svPanel"></div>
+        <ol class="sv-index" id="svIndex" aria-label="Páginas de la app"></ol>
+      </div>
+      <div class="sv-scene" aria-hidden="true"><div class="iso" id="svIso"></div><p class="sv-cap" id="svCap"></p></div>
+    </div>
+  </div>
+  <div class="sv-list wrap">
+    <p class="eb"><i></i>Qué hace</p><h2 class="hd h2" data-hd="Todo lo que|tu PC *necesita.*" style="margin-top:16px"></h2>
+    <p class="lead fu" style="--d:240ms;margin-top:18px;max-width:520px">Ocho páginas, una por tarea. Estas son las seis que más se usan.</p>
+    <ul class="sv-acc" id="svAcc"></ul>
+  </div>
+</section>
+
+<!-- PANTALLAS (zoom fijado) -->
+<section class="sec wk light rv" id="pantallas" data-sp aria-label="Pantallas de la app">
+  <div class="wk-stage">
+    <div class="wrap wk-head">
+      <div><p class="eb"><i></i>La app por dentro</p><h2 class="hd h2" data-hd="Así se ve|*por dentro.*" style="margin-top:16px"></h2></div>
+      <p class="wk-intro fu" style="--d:300ms">Pantallas reales de TigerOS: grafito profundo, naranja para lo que se puede pulsar y datos que salen de tu propio PC.</p>
+    </div>
+    <div class="wk-cam"><div class="wk-grid" id="wkGrid"></div></div>
+    <div class="wk-full" id="wkFull">
+      <div class="wk-shade"></div><div class="wk-blocks" id="wkBlocks" aria-hidden="true"></div>
+      <div class="wrap wk-case dark" id="wkCase" style="background:none"></div>
+    </div>
+  </div>
+  <div class="wk-list wrap">
+    <p class="eb"><i></i>La app por dentro</p><h2 class="hd h2" data-hd="Así se ve|*por dentro.*" style="margin-top:16px"></h2>
+    <p class="wk-intro fu" style="--d:200ms;margin-top:18px">Pantallas reales de TigerOS: grafito profundo, naranja para lo que se puede pulsar y datos que salen de tu propio PC.</p>
+    <div class="wk-cards" id="wkCards"></div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA (tablero fijado) -->
+<section class="sec ps light rv" id="proceso" data-sp aria-label="Cómo funciona">
+  <div class="ps-stage"><div class="wrap">
+    <div class="ps-head">
+      <div><p class="eb"><i></i>Cómo funciona</p><h2 class="hd h2" data-hd="De Windows de fábrica|a *PC de juego.*" style="margin-top:16px"></h2>
+        <p class="ps-intro fu" style="--d:260ms">Un recorrido de cuatro pasos, siempre el mismo. Tu Windows avanza una columna en cada uno y puedes volver atrás cuando quieras.</p></div>
+      <div class="ps-week fu" style="--d:360ms" aria-live="polite"><span>Paso</span><b id="psNum">01</b><span>/ 04</span><div class="ps-rail" id="psRail"><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="ps-board" id="psBoard"></div>
+    <ol class="ps-steps" id="psSteps"></ol>
+  </div></div>
+</section>
+
+<!-- RENDIMIENTO -->
+<section class="sec rd dark rv" id="rendimiento" aria-label="Rendimiento">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rd-head">
+      <p class="eb"><i></i>Rendimiento</p>
+      <h2 class="hd rd-h" data-hd="Cada recurso cuenta.|Cada *milisegundo* importa." style="margin-top:18px"></h2>
+    </div>
+    <div class="rd-grid">
+      <ul class="rd-ben">
+        <li class="fu" style="--d:200ms"><b>Más FPS</b><span>Menos procesos y servicios peleando con tu juego por la CPU.</span></li>
+        <li class="fu" style="--d:280ms"><b>Menos input lag</b><span>Ratón, temporizadores y prioridades ajustados para que respondan antes.</span></li>
+        <li class="fu" style="--d:360ms"><b>Más fluidez</b><span>Menos tirones: el 1 % low mejora cuando el sistema deja de interrumpir.</span></li>
+        <li class="fu" style="--d:440ms"><b>Tu hardware, mejor aprovechado</b><span>Energía, gráfica y red ajustadas a jugar, para NVIDIA y AMD.</span></li>
+      </ul>
+      <div class="rd-chart fu" style="--d:260ms" aria-label="Recreación de la pantalla Medir">
+        <div class="rd-ct"><div><b>Medir</b><small>Tiempo de fotograma · misma partida, antes y después</small></div><span class="rd-lg"><i class="a"></i>Antes<i class="d"></i>Después</span></div>
+        <svg viewBox="0 0 600 220" preserveAspectRatio="none" class="rd-svg" aria-hidden="true">
+          <g class="rd-gr"><line x1="0" y1="55" x2="600" y2="55"/><line x1="0" y1="110" x2="600" y2="110"/><line x1="0" y1="165" x2="600" y2="165"/></g>
+          <path class="rd-a" pathLength="1" d="M0 120 L20 112 L40 128 L60 104 L80 132 L100 60 L120 118 L140 108 L160 126 L180 112 L200 40 L220 120 L240 106 L260 130 L280 110 L300 116 L320 70 L340 124 L360 108 L380 118 L400 102 L420 128 L440 52 L460 114 L480 122 L500 106 L520 126 L540 112 L560 76 L580 118 L600 110"/>
+          <path class="rd-d" pathLength="1" d="M0 150 L20 146 L40 152 L60 144 L80 150 L100 138 L120 148 L140 145 L160 151 L180 146 L200 132 L220 149 L240 144 L260 150 L280 147 L300 148 L320 140 L340 151 L360 146 L380 148 L400 145 L420 150 L440 136 L460 147 L480 149 L500 145 L520 150 L540 146 L560 141 L580 148 L600 146"/>
+        </svg>
+        <div class="rd-kpi"><div><small>FPS medio</small><b class="up">Sube</b></div><div><small>1 % low</small><b class="up">Sube</b></div><div><small>Tirones</small><b class="up">Bajan</b></div><div><small>Medición</small><b>PresentMon</b></div></div>
+        <p class="rd-cap">Recreación de la pantalla Medir con un ejemplo ilustrativo. En tu PC verás tus propias cifras.</p>
+      </div>
+    </div>
+    <div class="rd-light fu" style="--d:200ms">
+      <div class="rd-lt"><p class="eb"><i></i>Ligera de verdad</p><h3>Hecha para optimizar, <em>no para sobrecargar.</em></h3></div>
+      <ul>
+        <li><b>&lt;1 %</b><span>de CPU con la app abierta en Inicio</span></li>
+        <li><b>0 %</b><span>de CPU minimizada: sensores y animaciones en pausa</span></li>
+        <li><b>1</b><span>único .exe portable, sin instalador</span></li>
+        <li><b>▶</b><span>«Al jugar» pausa sus lecturas mientras juegas</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CATÁLOGO EN CASILLAS -->
+<!-- AL JUGAR -->
+<section class="sec aj light rv" id="al-jugar" aria-label="Modo Al jugar">
+  <div class="wrap aj-grid">
+    <div class="aj-copy">
+      <p class="eb"><i></i>Modo Al jugar</p>
+      <h2 class="hd h2" data-hd="Abres el juego.|*Todo tu PC*|para él." style="margin-top:16px"></h2>
+      <p class="lead fu" style="--d:300ms">Actívalo una vez y TigerOS vigila tus juegos. Cuando abres uno, aparta lo que corre de fondo y le da al juego la prioridad de CPU, de disco y de energía. Cuando lo cierras, <b>todo vuelve a su estado</b> solo.</p>
+      <ul class="aj-pts fu" style="--d:420ms">
+        <li><b>Automático</b><span>Detecta el juego al abrirlo y al cerrarlo.</span></li>
+        <li><b>Tú eliges</b><span>Nueve acciones, cada una con lo que hace y lo que pierdes.</span></li>
+        <li><b>Sin rastro</b><span>Al salir, servicios, programas y plan de energía vuelven como estaban.</span></li>
+      </ul>
+      <p class="aj-note fu" style="--d:520ms">Incluido en la licencia para siempre.</p>
+    </div>
+    <div class="aj-win fu" style="--d:200ms" aria-label="Recreación del modo Al jugar">
+      <div class="aj-top"><span class="aj-dot"></span><div><b>Al jugar</b><small id="ajSt">Esperando un juego…</small></div><em class="aj-game">Fortnite</em></div>
+      <ul class="aj-list"><li style="--i:0"><span class="aj-t"><b>Detener los servicios del nivel Extremo</b><small>Solo mientras juegas</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:1"><span class="aj-t"><b>Cerrar programas de fondo</b><small>Los que tú elijas</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:2"><span class="aj-t"><b>Menos prioridad de CPU para el segundo plano</b><small>El juego va primero</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:3"><span class="aj-t"><b>Menos prioridad de disco para el segundo plano</b><small>Cargas sin esperas</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:4"><span class="aj-t"><b>Modo de eficiencia para el segundo plano</b><small>Lo de fondo, al mínimo</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:5"><span class="aj-t"><b>Wi-Fi sin búsquedas de redes</b><small>Menos picos de ping</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:6"><span class="aj-t"><b>Plan de energía Alto rendimiento</b><small>Vuelve al tuyo al salir</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:7"><span class="aj-t"><b>Confinar el segundo plano en parte de los núcleos</b><small>Núcleos libres para el juego</small></span><i class="aj-sw" aria-hidden="true"></i></li><li style="--i:8"><span class="aj-t"><b>Vaciar la memoria en espera si queda poca</b><small>RAM disponible</small></span><i class="aj-sw" aria-hidden="true"></i></li></ul>
+      <div class="aj-bot"><span>Al cerrar el juego, todo vuelve a su estado</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec im dark cut-t rv" data-sp aria-label="El catálogo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eb"><i></i>El catálogo</p><h2 class="hd h2" data-hd="169 ajustes,|*una casilla* cada uno." style="margin-top:16px;max-width:900px"></h2></div>
+      <p class="lead fu" style="--d:300ms;max-width:360px">Cada casilla es un ajuste real del catálogo de TigerOS. Pasa el ratón por encima para ver cuál es; el color marca su nivel.</p>
+    </div>
+    <dl class="im-stats" id="imStats">
+      <div class="im-stat fu" style="--d:200ms"><dt class="im-l">Ajustes en total</dt><dd class="im-v" data-roll="169" data-d="300"></dd></div>
+      <div class="im-stat fu" style="--d:310ms"><dt class="im-l">Nivel Básico</dt><dd class="im-v" data-roll="43" data-d="440"></dd></div>
+      <div class="im-stat fu" style="--d:420ms"><dt class="im-l">Nivel Avanzado</dt><dd class="im-v" data-roll="75" data-d="580"></dd></div>
+      <div class="im-stat fu" style="--d:530ms"><dt class="im-l">Nivel Extremo</dt><dd class="im-v" data-roll="51" data-d="720"></dd></div>
+    </dl>
+    <div class="im-map fu" style="--d:500ms">
+      <div class="im-grid" id="imGrid" role="img" aria-label="169 ajustes: 43 de nivel Básico, 75 de Avanzado y 51 de Extremo"></div>
+      <div class="im-foot"><span>29 opcionales · 25 categorías</span><span class="leg">Básico<i class="l0"></i> Avanzado<i class="l1"></i> Extremo<i class="l2"></i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORÍAS -->
+<section class="sec ca light rv" id="catalogo" aria-label="Categorías">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eb"><i></i>Categorías</p><h2 class="hd h2" data-hd="Dónde actúa|*cada* ajuste" style="margin-top:16px"></h2></div>
+      <div class="ca-side fu" style="--d:300ms"><p class="lead">Servicios, procesos, energía, red… Filtra por nivel para ver dónde toca cada uno.</p><div class="ca-n"><b>25</b><span>Categorías en producción</span></div></div>
+    </div>
+    <div class="chips fu" style="--d:350ms" id="caChips" role="group" aria-label="Filtrar por nivel"></div>
+    <div class="ca-grid" id="caGrid"></div>
+  </div>
+</section>
+
+<!-- DENTRO DE OPTIMIZAR -->
+<section class="sec dm dark rv" id="dentro" data-sp aria-label="Así se elige un ajuste">
+  <div class="dm-stage">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap dm-grid">
+      <div class="dm-copy">
+        <p class="eb"><i></i>Transparencia</p>
+        <h2 class="hd h2" data-hd="Sabes qué cambia|*antes* de cambiarlo" style="margin-top:16px"></h2>
+        <ol class="dm-steps" id="dmSteps">
+          <li class="on"><b>01</b><div><h3>Elige el nivel</h3><p>Básico, Avanzado o Extremo. Cada nivel dice lo que ganas y lo que pierdes.</p></div></li>
+          <li><b>02</b><div><h3>Marca el ajuste</h3><p>Cada uno con su nombre claro, qué hace y por qué ayuda a jugar.</p></div></li>
+          <li><b>03</b><div><h3>Mira qué toca</h3><p><em>Detalles técnicos</em> enseña la clave exacta del registro y el valor que escribe.</p></div></li>
+          <li><b>04</b><div><h3>Conoce su respaldo</h3><p>Cada ajuste lleva su <em>evidencia</em> y lo que pierdes, sin letra pequeña.</p></div></li>
+          <li><b>05</b><div><h3>Aplica y comprueba</h3><p>Copia de seguridad antes, comprobación después y <em>deshacer</em> con un clic.</p></div></li>
+        </ol>
+      </div>
+      <div class="dm-scene" aria-hidden="true">
+        <div class="aw" id="dmWin">
+          <div class="aw-title"><span class="aw-logo"></span>TigerOS<span class="aw-ctl"><i></i><i></i><i></i></span></div>
+          <div class="aw-body">
+            <aside class="aw-side">
+              <div class="aw-brand"><span class="aw-bl"></span><div><b>TigerOS</b><small>Rendimiento para jugar</small></div></div>
+              <p class="aw-g">Tu PC</p><span class="aw-n">Inicio</span>
+              <p class="aw-g">Rendimiento</p><span class="aw-n act">Optimizar</span><span class="aw-n">Juegos</span><span class="aw-n">Medir</span><span class="aw-n">Historial</span>
+              <p class="aw-g">Avanzado</p><span class="aw-n">Latencia</span><span class="aw-n">Sensores</span><span class="aw-n">Drivers</span><span class="aw-n">Diagnóstico</span>
+              <div class="aw-ready"><b><i></i>Listo para aplicar</b><small>Con permisos de administrador.</small></div>
+            </aside>
+            <main class="aw-main">
+              <h4>Optimizar</h4><p class="aw-sub">Cambios permanentes en Windows. Cada uno se comprueba al aplicarlo y se puede deshacer.</p>
+              <div class="aw-tabs"><span class="act">Ajustes de Windows</span><span>Discos</span><span>Arranque</span></div>
+              <div class="aw-lv">
+                <div class="aw-c b"><div><b>Básico</b><em>43 ajustes</em></div><p>Seguro para cualquiera. Quita lo que sobra y lo que trabaja mientras juegas.</p><dl><dt>Ganas</dt><dd>Menos procesos y avisos de fondo</dd></dl></div>
+                <div class="aw-c a"><div><b>Avanzado</b><em>+75</em></div><p>Ajusta a fondo el sistema, la CPU, la gráfica y la red.</p><dl><dt>Ganas</dt><dd>Más margen en juegos que tiran de CPU</dd></dl></div>
+                <div class="aw-c x"><div><b>Extremo</b><em>+51</em></div><p>Solo para un PC que únicamente se usa para jugar.</p><dl><dt class="r">Hay que escribir EXTREMO</dt></dl></div>
+              </div>
+              <div class="aw-list">
+                <p class="aw-grp">Juegos <small>8 ajustes · 7 marcados</small></p>
+                <div class="aw-row hl"><span class="aw-ck"></span><div><b>Desactivar grabación en segundo plano</b><small>Quita la captura de Game DVR, que gasta CPU y GPU mientras juegas. <u>Pierdes: los clips de Xbox Game Bar.</u></small></div><span class="aw-ev">Mecanismo</span><span class="aw-dt">Detalles técnicos</span></div>
+                <div class="aw-row"><span class="aw-ck on"></span><div><b>Quitar avisos de Game Bar</b><small>Evita que Game Bar aparezca al abrir juegos.</small></div><span class="aw-ev">Mecanismo</span><span class="aw-dt">Detalles técnicos</span></div>
+                <p class="aw-grp">Pantalla <small>3 ajustes · 3 marcados</small></p>
+                <div class="aw-row"><span class="aw-ck on"></span><div><b>Poner el monitor a sus Hz máximos</b><small>Usa la frecuencia más alta que admite tu pantalla.</small></div><span class="aw-ev g">Documentado</span><span class="aw-dt">Detalles técnicos</span></div>
+              </div>
+              <div class="aw-bar"><div><b>44 ajustes marcados</b><small>Antes de aplicar se crea una copia de seguridad.</small></div><span class="aw-apply">Aplicar 44 ajustes</span></div>
+            </main>
+          </div>
+          <div class="aw-status"><span><i></i>CPU <b>7 %</b></span><span>RAM <b>11,2 GB</b></span><span>Procesos <b>-</b></span><span>Cambios activos <b id="dmAct">0</b></span></div>
+        </div>
+        <!-- capas flotantes -->
+        <div class="fl fl-lv"><span class="fl-k">Nivel elegido</span><b>Básico</b><p>Seguro para cualquiera</p><em>43 ajustes</em></div>
+        <div class="fl fl-tech"><span class="fl-k">Detalles técnicos · juego.dvr.off</span>
+          <code><span>HKCU\System\GameConfigStore</span>GameDVR_Enabled <i>→ 0</i></code>
+          <code><span>HKCU\…\CurrentVersion\GameDVR</span>AppCaptureEnabled <i>→ 0</i></code>
+          <code><span>HKLM\…\Policies\Microsoft\Windows\GameDVR</span>AllowGameDVR <i>→ 0</i></code>
+        </div>
+        <div class="fl fl-ev"><span class="fl-k">Evidencia</span><b>Mecanismo</b><p>Se sabe exactamente qué cambia en Windows: la captura deja de trabajar en segundo plano.</p><div class="fl-lose"><span>Pierdes</span>Sin clips de Xbox Game Bar</div></div>
+        <div class="fl fl-ok"><span class="fl-dot"></span><div><b>44 ajustes aplicados</b><small>Comprobados · se deshacen en Historial</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FUENTES -->
+<section class="sec src light rv" aria-label="Fuentes oficiales">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eb"><i></i>Rigor técnico</p><h2 class="hd h2" data-hd="Respaldado por|la *documentación* oficial" style="margin-top:16px"></h2></div>
+      <p class="lead fu" style="--d:300ms">Los ajustes de TigerOS se basan en cómo funciona Windows por dentro. Aquí tienes algunos, con la fuente en la que se apoyan.</p>
+    </div>
+    <div class="src-grid">
+      <a class="src-c fu" style="--d:200ms" href="https://learn.microsoft.com/en-us/windows/win32/dxtecharts/taking-advantage-of-high-dpi-mouse-movement" target="_blank" rel="noopener"><span class="src-id">entrada.aceleracion.off</span><b>Ratón sin aceleración</b><p>El mismo movimiento recorre siempre la misma distancia en pantalla.</p><span class="src-ev g">Documentado</span><em>Microsoft Learn · Raw Input y ratones de alto DPI ↗</em></a>
+      <a class="src-c fu" style="--d:280ms" href="https://learn.microsoft.com/en-us/windows/win32/procthread/multimedia-class-scheduler-service" target="_blank" rel="noopener"><span class="src-id">cpu.responsiveness</span><b>Menos CPU reservada al fondo</b><p>Ajusta el planificador multimedia de Windows para que el fondo reserve menos.</p><span class="src-ev">Planificador multimedia</span><em>Microsoft Learn · Multimedia Class Scheduler ↗</em></a>
+      <a class="src-c fu" style="--d:360ms" href="https://learn.microsoft.com/en-us/windows/win32/api/timeapi/nf-timeapi-timebeginperiod" target="_blank" rel="noopener"><span class="src-id">x.temporizador.global</span><b>Temporizador global</b><p>Recupera en Windows 11 la resolución de temporizador que piden los juegos.</p><span class="src-ev">Mecanismo</span><em>Microsoft Learn · timeBeginPeriod ↗</em></a>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORIAL -->
+<section class="sec hi dark rv" aria-label="Historial">
+  <div class="wrap hi-wrap">
+    <div class="hi-l">
+      <p class="eb"><i></i>Historial</p><h2 class="hd h2" data-hd="Nada se toca|*sin apuntarlo*" style="margin-top:16px"></h2>
+      <p class="lead fu" style="--d:260ms">Cada cambio queda registrado con su valor anterior y se comprueba después de escribirlo. Así se ve un apunte por dentro.</p>
+      <ul class="hi-list fu" style="--d:340ms" id="hiList"></ul>
+      <div class="hi-nav fu" style="--d:420ms"><button type="button" id="hiPrev" aria-label="Anterior">←</button><button type="button" id="hiNext" aria-label="Siguiente">→</button><span id="hiCount">01 / 05</span></div>
+    </div>
+    <div class="term fu" style="--d:300ms" id="hiTerm"></div>
+  </div>
+</section>
+
+<!-- NIVELES -->
+<section class="sec lv light rv" id="niveles" aria-label="Niveles">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eb"><i></i>Niveles</p><h2 class="hd h2" data-hd="Tres niveles,|*tú* eliges" style="margin-top:16px"></h2></div>
+      <p class="lead fu" style="--d:300ms">Una sola clave te da <b>los tres niveles</b>. Se suman: Avanzado incluye Básico, y Extremo incluye los dos. Empieza por Básico y sube cuando quieras.</p>
+    </div>
+    <div class="lv-grid">
+      <div class="lv-card fu" style="--d:200ms">
+        <div class="lv-top"><h3><small>01</small>Básico</h3></div>
+        <p class="lv-d">Seguro para cualquiera. Quita lo que sobra y lo que trabaja mientras juegas.</p>
+        <div class="lv-big"><b>43</b><span>ajustes</span></div>
+        <ul class="lv-ul"><li>Menos procesos y avisos de fondo</li><li>El monitor a sus Hz máximos</li><li>Grabación y avisos de Game Bar fuera</li><li>Se pierde poco o nada</li></ul>
+        <a class="btn ghost" data-mag href="#empezar"><span class="cap"><span class="lbl"><span class="l1">Empezar por aquí</span><span class="l2" aria-hidden="true">Empezar por aquí</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+      </div>
+      <div class="lv-card feat dark fu" style="--d:320ms">
+        <div class="lv-top"><h3><small>02</small>Avanzado</h3><span class="lv-flag">Para ir a fondo</span></div>
+        <p class="lv-d">Ajusta a fondo el sistema, la CPU, la gráfica y la red. Para quien ya probó Básico.</p>
+        <div class="lv-big"><b>+75</b><span>ajustes</span></div>
+        <ul class="lv-ul"><li>Más margen en juegos que tiran de CPU</li><li>Servicios y tareas programadas a raya</li><li>Ajustes propios de NVIDIA y AMD</li><li>Algo más de consumo y menos efectos visuales</li></ul>
+        <a class="btn solid" data-mag href="#empezar"><span class="cap"><span class="lbl"><span class="l1">Quiero Avanzado</span><span class="l2" aria-hidden="true">Quiero Avanzado</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+      </div>
+      <div class="lv-card fu" style="--d:440ms">
+        <div class="lv-top"><h3><small>03</small>Extremo</h3><span class="lv-flag red">Riesgo alto</span></div>
+        <p class="lv-d">Solo para un PC que únicamente se usa para jugar.</p>
+        <div class="lv-big"><b>+51</b><span>ajustes</span></div>
+        <ul class="lv-ul"><li>Quita Windows Update y Defender</li><li>Quita SmartScreen, HVCI/VBS y mitigaciones</li><li>27 de ellos piden reiniciar</li></ul>
+        <div class="gate" id="gate"><label for="gateIn">Escribe EXTREMO para elegirlo</label><input id="gateIn" autocomplete="off" spellcheck="false" maxlength="7">
+          <a class="btn solid" href="#empezar" tabindex="-1" aria-disabled="true"><span class="cap"><span class="lbl"><span class="l1">Lo entiendo</span><span class="l2" aria-hidden="true">Lo entiendo</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a></div>
+      </div>
+    </div>
+    <div class="lv-sup fu" style="--d:500ms"><span class="lv-sup-i" aria-hidden="true"></span><p><b>La licencia para siempre incluye soporte personal de por vida.</b> Te ayudo a elegir nivel y a sacarle partido. <a href="#soporte">Cómo funciona</a></p></div>
+    <p class="lv-note fu" style="--d:560ms">Ningún nivel toca el proceso del juego ni el anticheat · Deshacer no necesita clave</p>
+  </div>
+</section>
+
+<!-- SOPORTE -->
+<section class="sec sp dark rv" id="soporte" aria-label="Soporte de por vida">
+  <div class="hero-glow" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+  <div class="wrap sp-grid">
+    <div class="sp-copy">
+      <p class="eb"><i></i>Incluido en la licencia para siempre</p>
+      <h2 class="hd h2" data-hd="Una licencia.|*Un desarrollador*|a tu lado." style="margin-top:16px"></h2>
+      <p class="sp-lead fu" style="--d:300ms">Detrás de TigerOS hay una persona real: quien lo ha diseñado, programado y probado. Con la licencia para siempre tienes <em>soporte personal de por vida</em>, sin suscripciones ni pagos extra.</p>
+      <ul class="sp-list fu" style="--d:420ms">
+        <li><b>Te ayudo a empezar</b><span>Qué nivel elegir y cómo sacarle partido a cada página.</span></li>
+        <li><b>Resuelvo tus dudas</b><span>Qué hace cada ajuste y si le conviene a tu PC.</span></li>
+        <li><b>Te acompaño si algo falla</b><span>Si ves algo raro con la app, lo vemos juntos.</span></li>
+        <li><b>Hablas con quien lo ha hecho</b><span>Sin centralitas ni respuestas automáticas.</span></li>
+      </ul>
+      <div class="btns fu" style="--d:520ms" id="spBtns"></div>
+      <p class="sp-note fu" style="--d:600ms">Por WhatsApp o Discord. Atención según disponibilidad, en un plazo razonable. Cubre TigerOS y su uso; no incluye reparaciones ajenas a la app.</p>
+    </div>
+    <div class="sp-chat" id="spChat" aria-label="Ejemplo de consulta">
+      <div class="sp-ch-top"><span class="sp-av">T</span><div><b>Soporte TigerOS</b><small><i></i>El desarrollador</small></div><em>Ejemplo de consulta</em></div>
+      <div class="sp-ch-body">
+        <p class="msg me" style="--i:0">He aplicado Básico y va mejor. ¿Me conviene pasar a Avanzado?</p>
+        <p class="msg" style="--i:1">Si tus juegos tiran de CPU, sí. Antes haz una pasada en Medir para comparar después.</p>
+        <p class="msg" style="--i:2">Y si algo no te convence, en Historial lo deshaces con un clic.</p>
+        <p class="msg me" style="--i:3">Perfecto, lo pruebo esta noche 🙌</p>
+        <p class="msg typing" style="--i:4"><i></i><i></i><i></i></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section class="sec fq light rv" id="preguntas" aria-label="Preguntas">
+  <div class="wrap fq-wrap">
+    <div>
+      <p class="eb"><i></i>Preguntas</p><h2 class="hd h2" data-hd="Lo que|*te preguntarás*" style="margin-top:16px"></h2>
+      <div class="fq-term term fu" style="--d:300ms" aria-hidden="true"><div class="term-bar"><span class="dots"><i></i><i></i><i></i></span><b>tigeros --ayuda</b></div><div class="term-in" id="fqTerm"></div></div>
+    </div>
+    <ul class="fq-list" id="fqList"></ul>
+  </div>
+</section>
+
+<!-- EMPEZAR -->
+<section class="sec cta dark rv" id="empezar" aria-label="Empezar">
+  <div class="hero-glow" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+  <div class="wrap cta-wrap">
+    <div>
+      <p class="eb"><i></i>Empezar</p>
+      <h2 class="hd cta-h" data-hd="Pongamos|*tu PC*|a punto" style="margin-top:20px"></h2>
+      <p class="cta-p fu" style="--d:300ms">Un solo pago y TigerOS es tuyo para siempre. Optimiza hoy y vuelve a optimizar cada vez que tu PC se cargue, sin pagar nada más.</p>
+      <div class="btns fu" style="--d:420ms">
+        <a class="btn solid" data-mag href="#" data-contacto><span class="cap"><span class="lbl"><span class="l1">Pide tu clave</span><span class="l2" aria-hidden="true">Pide tu clave</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+        <a class="btn ghost" data-mag href="#" data-discord><span class="cap"><span class="lbl"><span class="l1">Por Discord</span><span class="l2" aria-hidden="true">Por Discord</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a>
+      </div>
+      <div class="lic fu" style="--d:520ms">
+        <div class="lic-c"><span class="lic-k">Licencia para siempre</span><b class="lic-p">29,99 €</b><p>Pago único. Los tres niveles, reoptimiza cuando quieras y soporte de por vida.</p></div>
+        <div class="lic-c"><span class="lic-k">Pase de 1 día</span><b class="lic-p">19,99 €</b><p>Optimiza tu PC durante 24 horas y <b>la optimización se queda guardada</b>. Después no podrás volver a optimizar ni usar Al jugar, y el soporte es solo ese día.</p></div>
+        <div class="lic-c"><span class="lic-k">Segundo PC</span><b class="lic-p">+15,99 €</b><p>Solo con la licencia para siempre. Para otro PC tuyo o el de un amigo, también con soporte.</p></div>
+      </div>
+      <ul class="cta-ul fu" style="--d:600ms"><li><a href="https://discord.gg/khnHNQuKsc" target="_blank" rel="noopener">Únete al Discord de TigerOS</a></li><li>Pago por Bizum, acordado por WhatsApp o Discord</li><li>Los tres niveles en cualquier licencia</li><li>Soporte personal de por vida</li><li>Deshacer no necesita clave</li><li>Windows 10 y 11 · NVIDIA y AMD</li></ul>
+    </div>
+    <div class="cta-side"><div class="cta-obj" id="ctaObj" role="img" aria-label="Bloques que encajan formando un cubo"><canvas></canvas></div>
+    <div class="lk" id="lk" aria-label="Pantalla de entrada de TigerOS">
+      <div class="lk-bar"><span class="lk-mk"><img src="img/tiger.png" alt="" width="19" height="16">TigerOS</span><span class="lk-dots"><i></i><i></i><i></i></span></div>
+      <div class="lk-body">
+        <p class="lk-h">Escribe tu clave para entrar</p>
+        <p class="lk-s">Pégala tal como te la han pasado.</p>
+        <div class="lk-in"><span id="lkKey"></span><b class="lk-car"></b></div>
+        <p class="lk-st" id="lkSt">&nbsp;</p>
+        <div class="lk-pc"><div><small>Código de este PC</small><code>7F3A-92C1-E04B</code></div><span class="lk-b">Copiar</span></div>
+        <p class="lk-s">Pásalo a quien te da las claves si te pide el código.</p>
+        <div class="lk-btns"><span class="lk-b pri" id="lkGo">Entrar</span><span class="lk-b">Salir</span></div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+</main>
+
+<!-- PIE -->
+<footer class="sec ft dark rv" id="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="fu">
+        <p class="ft-kick"><i></i>29,99 € · pago único</p>
+        <a class="ft-mail" href="#" data-contacto><span>Pide tu clave de TigerOS</span><em aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></em></a>
+        <div class="ft-live"><span><i class="gled"></i>Versión privada · acceso por clave</span><span>Hora local · <b id="clock2" style="font-weight:400">00:00</b></span></div>
+      </div>
+      <div class="ft-cols fu" style="--d:150ms">
+        <div><p class="ft-h">La app</p><ul><li><a href="#que-hace">Optimizar</a></li><li><a href="#que-hace">Juegos</a></li><li><a href="#que-hace">Competitivo</a></li><li><a href="#que-hace">Latencia</a></li><li><a href="#que-hace">Medir</a></li><li><a href="#que-hace">Historial</a></li></ul></div>
+        <div><p class="ft-h">Web</p><ul><li><a href="#pantallas">Pantallas</a></li><li><a href="#proceso">Cómo funciona</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#niveles">Niveles</a></li><li><a href="#preguntas">Preguntas</a></li></ul></div>
+        <div><p class="ft-h">Contacto</p><ul><li><a href="#" data-contacto>WhatsApp</a></li><li><a href="#" data-discord>Discord</a></li><li><a href="https://discord.gg/khnHNQuKsc" target="_blank" rel="noopener">Servidor de Discord</a></li><li><a href="legal.html">Condiciones y privacidad</a></li></ul></div>
+        <div><p class="ft-h">Requisitos</p><ul><li><span>Windows 10 y 11</span></li><li><span>NVIDIA o AMD</span></li><li><span>Sin instalador</span></li><li><span>Un único .exe</span></li></ul></div>
+      </div>
+    </div>
+    <div class="ft-mid"><span>Hecho en C# y .NET · sin dependencias de terceros</span>
+      <a class="btn quiet" data-mag href="#top" id="toTop"><span class="cap"><span class="lbl"><span class="l1">Volver arriba</span><span class="l2" aria-hidden="true">Volver arriba</span></span><span class="arr" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></span></a></div>
+    <div class="ft-band" id="ftBand"><span class="ft-wm" id="ftWm">TIGEROS</span><canvas class="ft-cv" id="ftCv" aria-hidden="true"></canvas></div>
+    <div class="ft-legal"><span>© <span id="yr">2026</span> TigerOS</span><span class="ft-made"><a href="legal.html">Legal</a> · Hecho en España · para jugar</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+<script src="js/catalogo.js" defer></script>
+<script src="js/main.js?v=19" defer></script>
+</body>
+</html>
