@@ -5,7 +5,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const io3 = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2; };
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RM = false; // animaciones siempre activas
 const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
 const pad2 = n => String(n).padStart(2, '0');
 const ARR = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>';
@@ -661,7 +661,7 @@ if (ctaCubes) ctaCubes.on = true;
     const t = setInterval(() => {
       key.textContent = K.slice(0, ++i);
       if (i >= K.length) { clearInterval(t); setTimeout(() => { go.classList.add('hit'); setTimeout(() => { go.classList.remove('hit'); lk.classList.add('ok'); st.textContent = 'Clave válida · sin caducidad'; }, 220); }, 500); }
-    }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 55);
+    }, 55);
   };
   new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); setTimeout(run, 500); } }, { threshold: .4 }).observe(lk);
 })();
