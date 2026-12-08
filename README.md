@@ -12,7 +12,7 @@
 ![.NET 10](.github/readme/insignias/net-10-0f1318-43a9.svg)
 ![C# · WPF](.github/readme/insignias/c-wpf-0f1318-b97a.svg)
 ![Pruebas](.github/readme/insignias/pruebas-1-300-0f1318-9a48.svg)
-![Estado](.github/readme/insignias/estado-en-pruebas-0f1318-98fc.svg)
+![Estado](.github/readme/insignias/estado-en-funcionamiento.svg)
 
 <br>
 
