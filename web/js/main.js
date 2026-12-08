@@ -605,10 +605,11 @@ if (ctaCubes) ctaCubes.on = true;
 (() => {
   const band = $('#ftBand'), wm = $('#ftWm'), cv = $('#ftCv'), ctx = cv.getContext('2d');
   let fs = 40;
-  const fit = () => { wm.style.fontSize = '100px'; const r = band.clientWidth / wm.scrollWidth; fs = 100 * r * .995; wm.style.fontSize = fs + 'px'; resize(); };
+  let lastW = -1;
+  const fit = () => { const bw = band.clientWidth; if (bw === lastW) return; lastW = bw; wm.style.fontSize = '100px'; const r = band.clientWidth / wm.scrollWidth; fs = 100 * r * .995; wm.style.fontSize = fs + 'px'; resize(); };
   let W = 0, H = 0, dpr = 1, cell = 14, cols = 0, rows = 0, heat = new Float32Array(0), dirty = true, vis = false;
   function resize() { const r = band.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); dpr = Math.min(2, devicePixelRatio || 1); cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cell = Math.max(9, Math.round(W / 110)); cols = Math.ceil(W / cell); rows = Math.ceil(H / cell); heat = new Float32Array(cols * rows); dirty = true; }
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { lastW = -1; fit(); });
   new ResizeObserver(fit).observe(band);
   new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(band);
   const rnd = n => { const t = Math.sin(n * 91.7 + 17.3) * 43758.5453; return t - Math.floor(t); };
