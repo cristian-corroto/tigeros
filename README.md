@@ -151,13 +151,13 @@ flowchart TB
 
 ## Estado
 
-En pruebas con un grupo reducido de usuarios. **Sin descarga pública por ahora**; el código fuente es privado.
+Disponible con clave: precios, compra y soporte en **[tigeros.cristiancorroto.com](https://tigeros.cristiancorroto.com)**. **Sin descarga pública**; el código fuente es privado.
 
 ## Autor
 
 Diseñada y desarrollada por **Cristian Corroto**, con apoyo de IA en el código y en la investigación de cada ajuste de Windows. Yo decidí qué tenía que hacer y cómo controlar cada cambio, y la probé nivel a nivel en PCs reales.
 
-[Portfolio](https://cristiancorroto.com) · [LinkedIn](https://www.linkedin.com/in/cristian-corroto)
+[Web de TigerOS](https://tigeros.cristiancorroto.com) · [Portfolio](https://cristiancorroto.com) · [LinkedIn](https://www.linkedin.com/in/cristian-corroto)
 
 ---
 
