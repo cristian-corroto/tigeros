@@ -8,9 +8,9 @@
 
 <br>
 
-![HTML · CSS · JS](https://img.shields.io/badge/HTML·CSS·JS-sin%20frameworks-0F1318?style=for-the-badge&labelColor=FF7A1A)
+![HTML · CSS · JS](https://img.shields.io/badge/HTML%C2%B7CSS%C2%B7JS-sin%20frameworks-0F1318?style=for-the-badge&labelColor=FF7A1A)
 ![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-0F1318?style=for-the-badge&labelColor=4CC9F0)
-![Móvil](https://img.shields.io/badge/PC·Android·iPhone-listo-0F1318?style=for-the-badge&labelColor=4FD18B)
+![Móvil](https://img.shields.io/badge/PC%C2%B7Android%C2%B7iPhone-listo-0F1318?style=for-the-badge&labelColor=4FD18B)
 
 ### [🌐 tigeros.cristiancorroto.com](https://tigeros.cristiancorroto.com)
 

@@ -8,7 +8,7 @@
 
 <br>
 
-![Windows 10 · 11](https://img.shields.io/badge/Windows-10%20·%2011-0F1318?style=for-the-badge&labelColor=4CC9F0)
+![Windows 10 · 11](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0F1318?style=for-the-badge&labelColor=4CC9F0)
 ![.NET 10](https://img.shields.io/badge/.NET-10-0F1318?style=for-the-badge&logo=dotnet&logoColor=B49BFF)
 ![C# · WPF](https://img.shields.io/badge/C%23-WPF-0F1318?style=for-the-badge&labelColor=FF7A1A)
 ![Pruebas](https://img.shields.io/badge/pruebas-1.300%2B-0F1318?style=for-the-badge&labelColor=4FD18B)
