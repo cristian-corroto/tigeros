@@ -606,11 +606,13 @@ if (ctaCubes) ctaCubes.on = true;
   const band = $('#ftBand'), wm = $('#ftWm'), cv = $('#ftCv'), ctx = cv.getContext('2d');
   let fs = 40;
   let lastW = -1;
-  const fit = () => { const bw = band.clientWidth; if (bw === lastW) return; lastW = bw; wm.style.fontSize = '100px'; const r = band.clientWidth / wm.scrollWidth; fs = 100 * r * .995; wm.style.fontSize = fs + 'px'; resize(); };
+  if (!FINE) cv.style.display = 'none';
+  const fit = () => { const bw = band.clientWidth; if (bw === lastW && wm.getBoundingClientRect().width <= bw) return; lastW = bw; wm.style.fontSize = '100px'; const r = bw / wm.getBoundingClientRect().width; fs = 100 * r * (FINE ? .995 : .97); wm.style.fontSize = fs + 'px'; resize(); };
+  if (document.fonts) document.fonts.addEventListener('loadingdone', () => { lastW = -1; fit(); });
   let W = 0, H = 0, dpr = 1, cell = 14, cols = 0, rows = 0, heat = new Float32Array(0), dirty = true, vis = false;
   function resize() { const r = band.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height); dpr = Math.min(2, devicePixelRatio || 1); cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cell = FINE ? Math.max(9, Math.round(W / 110)) : 16; cols = Math.ceil(W / cell); rows = Math.ceil(H / cell); heat = new Float32Array(cols * rows); dirty = true; }
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { lastW = -1; fit(); });
-  new ResizeObserver(fit).observe(band);
+  const ro = new ResizeObserver(fit); ro.observe(band); ro.observe(wm);
   new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(band);
   const rnd = n => { const t = Math.sin(n * 91.7 + 17.3) * 43758.5453; return t - Math.floor(t); };
   const paint = (x, y, rad, v) => {
@@ -633,7 +635,7 @@ if (ctaCubes) ctaCubes.on = true;
   const t0 = performance.now(), brass = getComputedStyle(document.documentElement).getPropertyValue('--brass').trim().replace('#', '');
   const rgb = [0, 2, 4].map(i => parseInt(brass.slice(i, i + 2), 16)).join(',');
   subs.add(now => {
-    if (!vis || !cols) return;
+    if (!FINE || !vis || !cols) return;
     if (!RM && FINE) { if (Math.random() < .08) paint(Math.random() * W, Math.random() * H, 0, .8); }
     let any = false; for (let i = 0; i < heat.length; i++) if (heat[i] > .01) { any = true; break; }
     if (!any && !dirty) return; dirty = false;
